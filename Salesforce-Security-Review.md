@@ -2,8 +2,8 @@
 An AppExchange Security Review is required for each listed version of a package. This is also required for creating updated Trialforce Source Orgs, Trialforce Templates, and Trial Orgs. An official manual review by Salesforce is required every 2 years for the package. Individual versions undergo an automatic review for each listed version on the AppExchange.
 
 To complete a Security Review:
-- Access and complete the Source Code Scan in Partner Portal (scan results document required later): 
-
+- Access and complete the Source Code Scan in the [Partner Security Portal](https://security.secure.force.com/sourcescanner/)
+- Fix any security issues found by the scan and document any false positives
 - Navigate to the [Partner Community](https://partners.salesforce.com/) > Publishing > Packages > Start Review on the latest package
 
 
